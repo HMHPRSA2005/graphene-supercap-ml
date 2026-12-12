@@ -1,0 +1,33 @@
+{
+  "nguon": "ket_qua\\giai_doan_1_moi",
+  "mo_hinh": [
+    "svr",
+    "gp_da_nhiem",
+    "mlp",
+    "gpr"
+  ],
+  "doi_chung": [
+    "chon_dang_ham",
+    "tb_theo_muc"
+  ],
+  "giu": [
+    "svr",
+    "gp_da_nhiem",
+    "mlp",
+    "gpr",
+    "chon_dang_ham",
+    "tb_theo_muc"
+  ],
+  "ly_do": "4 mô hình có điểm tổng hợp KB1+KB2 tốt nhất (giai_doan_1_moi/best/xep_hang_chung.csv); đối chứng chỉ làm mốc so sánh.",
+  "thong_ke": {
+    "ket_qua_kb1_kb4.csv": {
+      "truoc": 38730,
+      "sau": 27790
+    },
+    "thoi_gian_don_vi.csv": {
+      "truoc": 2433,
+      "sau": 1819
+    }
+  },
+  "thoi_diem": "2026-12-12T18:47:02+00:00"
+}

@@ -1,0 +1,113 @@
+### luu_best Sun Dec 13 01:47:48 SEAST 2026
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\interpolation.py:66: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  summing_matrix = torch.sparse_coo_tensor(
+[KB1] svr cách B n_ao=100 σ=0.03 tham số {"C": 100, "epsilon": 0.01, "gamma": 0.1} → KB1: MAPE Csp 9.47%, Pd 10.55% (35 ứng viên) → ket_qua\giai_doan_1_gon\best\best_KB1.joblib
+[KB2] svr cách C n_ao=100 σ=0.01 tham số {"C": 100, "epsilon": 0.05, "gamma": 0.1} → KB2: MAPE Csp 59.29%, Pd 19.04% (35 ứng viên) → ket_qua\giai_doan_1_gon\best\best_KB2.joblib
+[chung] svr cách C n_ao=100 σ=0.01 tham số {"C": 100, "epsilon": 0.01, "gamma": 0.1} → KB1: MAPE Csp 9.50%, Pd 10.61% | KB2: MAPE Csp 59.29%, Pd 19.04% (35 ứng viên) → ket_qua\giai_doan_1_gon\best\best_chung.joblib
+[co_khoang] gp_da_nhiem cách A n_ao=0 σ=0.03 tham số {} → KB1: MAPE Csp 11.65%, Pd 14.94% | KB2: MAPE Csp 64.89%, Pd 21.69% (12 ứng viên) → ket_qua\giai_doan_1_gon\best\best_co_khoang.joblib
+khớp lại toàn bộ 48 số đo để sử dụng; độ tin cậy xem MAPE kiểm tra trong .json
+### ve_hinh_ch5 Sun Dec 13 01:48:18 SEAST 2026
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\interpolation.py:66: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  summing_matrix = torch.sparse_coo_tensor(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+Bỏ qua ket_qua_kb5.csv: chưa có tệp.
+Bỏ qua KB5: thiếu cột Csp, Csp_hat, buoc, cuoi_moi_truong, moi_truong, phuong_phap, ratio, seed, thu_tu.
+khớp lại để sử dụng, không phải kết quả kiểm tra
+Đã ghi 50 tệp:
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_2.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_2.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_2_gon.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_2_gon.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\phu_luc_sai_so_dien_cuc.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\phu_luc_sai_so_dien_cuc.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_kb1_theo_muc.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_kb1_theo_muc.tex
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_2.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_2.pdf
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_3.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_3.pdf
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_gon.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_gon.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_wilcoxon_holm.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_wilcoxon_holm.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_tham_chieu_B5.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_3_tham_chieu_B5.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_4_so_lieu.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_4_so_lieu.tex
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_4.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_4.pdf
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_5_so_lieu.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_5_so_lieu.tex
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_5.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_5.pdf
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_6_so_lieu.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\hinh_5_6_so_lieu.tex
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_6.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_6.pdf
+  ket_qua\giai_doan_1_gon\bang_ch5\kb3_k_dat_nguong.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\kb3_k_dat_nguong.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_6.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_6.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_6_gon.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\bang_5_6_gon.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\do_phu_tung_seed.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\do_phu_tung_seed.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\do_phu.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\do_phu.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\ung_dung_du_doan.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\ung_dung_du_doan.tex
+  ket_qua\giai_doan_1_gon\bang_ch5\ung_dung_de_xuat.csv
+  ket_qua\giai_doan_1_gon\bang_ch5\ung_dung_de_xuat.tex
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_9.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_9.pdf
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_10.png
+  ket_qua\giai_doan_1_gon\hinh_ch5\hinh_5_10.pdf
+### so_sanh Sun Dec 13 01:49:16 SEAST 2026
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\cholesky.py:41: NumericalWarning: A not p.d., added jitter of 1.0e-08 to the diagonal
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\linear_operator\utils\interpolation.py:66: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  summing_matrix = torch.sparse_coo_tensor(
+Khớp lại để sử dụng; độ tin cậy dự đoán xem kết quả KB1/KB2.
+Khoảng J chung: [9.09091, 47.619] A/g.
+Miền chung: [9.09091, 47.619] A/g; 60 điểm.
+svr: Không có dải bất định; seed 0.
+gp_da_nhiem: Khoảng dự đoán biên 95% từ sd mô hình; seed 0.
+mlp: Không có dải bất định; seed 0 1 2 3 4 5 6 7 8 9.
+gpr: Khoảng dự đoán biên 95% từ sd mô hình; seed 0.
+chon_dang_ham: Không có dải bất định; seed 0.
+chon_dang_ham: điện cực tốt nhất theo Csp tại các nút lưới:
+  J ∈ [9.09091, 47.619] A/g: 0.1
+  Tỉ lệ lưới mà 0,1 tốt nhất: 100.0%; xác suất/tần suất trung bình của 0,1: nan.
+gp_da_nhiem: điện cực tốt nhất theo Csp tại các nút lưới:
+  J ∈ [9.09091, 47.619] A/g: 0.1
+  Tỉ lệ lưới mà 0,1 tốt nhất: 100.0%; xác suất/tần suất trung bình của 0,1: 0.9999.
+gpr: điện cực tốt nhất theo Csp tại các nút lưới:
+  J ∈ [9.09091, 47.619] A/g: 0.1
+  Tỉ lệ lưới mà 0,1 tốt nhất: 100.0%; xác suất/tần suất trung bình của 0,1: 0.9687.
+mlp: điện cực tốt nhất theo Csp tại các nút lưới:
+  J ∈ [9.09091, 47.619] A/g: 0.1
+  Tỉ lệ lưới mà 0,1 tốt nhất: 100.0%; xác suất/tần suất trung bình của 0,1: 1.
+svr: điện cực tốt nhất theo Csp tại các nút lưới:
+  J ∈ [9.09091, 21.7009] A/g: 0.05
+  J ∈ [22.3186, 47.619] A/g: 0.1
+  Tỉ lệ lưới mà 0,1 tốt nhất: 46.7%; xác suất/tần suất trung bình của 0,1: nan.
+Đồng thuận toàn bộ: 46.7%; đồng thuận đa số trung bình: 89.3% (5 mô hình).
+Ngoài miền đo: 0; không hợp lệ: 0. Đã ghi: ket_qua\giai_doan_1_gon\so_sanh
+### XONG Sun Dec 13 01:50:36 SEAST 2026

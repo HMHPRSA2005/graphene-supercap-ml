@@ -1,0 +1,17 @@
+% Cần \usepackage{array,booktabs}
+\begingroup
+\centering
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.680\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.140\linewidth-1.960\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.155\linewidth-2.170\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.155\linewidth-2.170\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.170\linewidth-2.380\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.155\linewidth-2.170\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.080\linewidth-1.120\tabcolsep\relax}}
+\toprule
+Mô hình & Cấu hình & KB1 $C_{sp}$ & KB1 $P_d$ & KB2 $C_{sp}$ & KB2 $P_d$ & Điểm \\
+\midrule
+SVR & C ×100, σ 1\% & 9,50 $\pm$ 0,09 & 10,61 $\pm$ 0,08 & 59,29 $\pm$ 0,45 & 19,04 $\pm$ 0,16 & 24,61 \\
+GP đa nhiệm & A & 11,65 $\pm$ 0,28 & 14,94 $\pm$ 0,04 & 64,89 $\pm$ 11,30 & 21,69 $\pm$ 0,13 & 28,29 \\
+MLP & D ×100 & 9,91 $\pm$ 0,55 & 13,15 $\pm$ 0,14 & 69,15 $\pm$ 22,16 & 21,78 $\pm$ 3,38 & 28,50 \\
+GPR & A & 12,82 & 13,11 & 59,35 & 29,36 & 28,66 \\
+Đối chứng & Chọn dạng hàm & 9,33 & 13,13 & 112,54 & 39,48 & 43,62 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize MAPE (\%), trung bình điện cực rồi trung bình $\pm$ SD qua 10 hạt giống (không ghi SD với mô hình tất định). Điểm = trung bình của (MAPE Csp + MAPE Pd)/2 trên KB1 và KB2. Mỗi mô hình lấy cấu hình có điểm thấp nhất; A chỉ dùng số đo thật; đối chứng khớp trực tiếp trên số đo thật.}
+\endgroup

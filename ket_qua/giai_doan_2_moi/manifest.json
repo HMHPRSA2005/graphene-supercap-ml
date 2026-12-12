@@ -1,0 +1,481 @@
+{
+  "phien_ban_manifest": 1,
+  "thoi_diem": "2026-11-26T03:28:38.280090+00:00",
+  "git_commit": "d089669b73d5b94263f134a0fabeb44d2579241f",
+  "phien_ban": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "torch": "2.15.0+cpu",
+    "gpytorch": "1.15.2",
+    "tabpfn": "10.2.0",
+    "tabm": "0.0.3"
+  },
+  "tien_do": {
+    "chinh": {
+      "da_du": 376,
+      "can_co": 376
+    },
+    "du_lieu_ao": {
+      "da_du": 600,
+      "can_co": 600
+    },
+    "so_mau": {
+      "da_du": 480,
+      "can_co": 480
+    },
+    "sigma": {
+      "da_du": 480,
+      "can_co": 480
+    },
+    "kb3": {
+      "da_du": 400,
+      "can_co": 400
+    },
+    "kb4": {
+      "da_du": 128,
+      "can_co": 128
+    },
+    "moi": {
+      "da_du": 329,
+      "can_co": 329
+    },
+    "thu": {
+      "da_du": 0,
+      "can_co": 68
+    }
+  },
+  "thieu": [],
+  "tep": [
+    {
+      "ten": "bang_ch5/bang_5_2.csv",
+      "kich_thuoc": 18758,
+      "sha256": "85b014a1f5dbeb45144aefa36d1afcf2cc00b372aeeb5d701fe85dbefd0533f1"
+    },
+    {
+      "ten": "bang_ch5/bang_5_2.tex",
+      "kich_thuoc": 20232,
+      "sha256": "dafe880cf0853eb37c59adab6584eba3c6fc7df746269d2bf3f774237be7b940"
+    },
+    {
+      "ten": "bang_ch5/bang_5_2_gon.csv",
+      "kich_thuoc": 668,
+      "sha256": "3104ce03d4ed36acb7fa4572e09fe7ad51f7cc81e1609236be1f8926878e513e"
+    },
+    {
+      "ten": "bang_ch5/bang_5_2_gon.tex",
+      "kich_thuoc": 1606,
+      "sha256": "e7006f5a455809a98cbbf1c4e5c57523e765804bcf322e2593a9cee8d86ff4c5"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3.csv",
+      "kich_thuoc": 5717,
+      "sha256": "556ad9462aaa7f26e65456469b005ace436ae08d3323d2dc1460357ce4103e3b"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3.tex",
+      "kich_thuoc": 13247,
+      "sha256": "a477386eb0d87fa2146cae03d211cd0718abb264aa44acc4fe18f60b77937754"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_gon.csv",
+      "kich_thuoc": 513,
+      "sha256": "affe86e9a1dcd75f2ec373576f4b48c487fe64b9eb78090f679aa5fc23573281"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_gon.tex",
+      "kich_thuoc": 1142,
+      "sha256": "3fbc316ed791b6e2141ffaf69bf4350def7c3f9980c9b4f3a2c4ec25d8049e07"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_tham_chieu_B5.csv",
+      "kich_thuoc": 1314,
+      "sha256": "1e7705bbdd925f00833092900f7e9b4e80b2b36ff91d058a2f4f9c6e6412431d"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_tham_chieu_B5.tex",
+      "kich_thuoc": 2735,
+      "sha256": "b6959d277fe6992d3f7b776c7d2d98853b8bb86a38f0f86b1321778e358e5324"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_wilcoxon_holm.csv",
+      "kich_thuoc": 4293,
+      "sha256": "5b914c7dc4eb7feaf14bd3dd6e12203ba32c5eb37275612a7b6b7981fdc75f00"
+    },
+    {
+      "ten": "bang_ch5/bang_5_3_wilcoxon_holm.tex",
+      "kich_thuoc": 13886,
+      "sha256": "2142de8616a761b9f3c0830e647216184d8bfeed6412931cfffb3521b378d8eb"
+    },
+    {
+      "ten": "bang_ch5/bang_5_6.csv",
+      "kich_thuoc": 6208,
+      "sha256": "9059eed86cf0c45bdec33cafb7bab107ce6deb5eff12ca081f9457980f3fe749"
+    },
+    {
+      "ten": "bang_ch5/bang_5_6.tex",
+      "kich_thuoc": 14711,
+      "sha256": "bd1f4f8913d2a96f2304fe6de2f15d70369342e2c9f7a6a11dc2d47081846889"
+    },
+    {
+      "ten": "bang_ch5/bang_5_6_gon.csv",
+      "kich_thuoc": 577,
+      "sha256": "4730a76658fb0067a4c549a05615d701da37325168333a6ab2bab3d6b75d4464"
+    },
+    {
+      "ten": "bang_ch5/bang_5_6_gon.tex",
+      "kich_thuoc": 1412,
+      "sha256": "3584f180e3ab750bf21fdb7857d0e2a0995463c8a9164ea4e69dab7edb0e7ac5"
+    },
+    {
+      "ten": "bang_ch5/bang_kb1_theo_muc.csv",
+      "kich_thuoc": 8536,
+      "sha256": "c84095fbee86f6aed38fab18ee8bb4c8fef4c2922473b4a14884b5ff243de555"
+    },
+    {
+      "ten": "bang_ch5/bang_kb1_theo_muc.tex",
+      "kich_thuoc": 19809,
+      "sha256": "c541c73070abefb708dba6ee8216c64e0ee33355c99e082e95b2f47522e7a237"
+    },
+    {
+      "ten": "bang_ch5/do_phu.csv",
+      "kich_thuoc": 6849,
+      "sha256": "eb9a694df90746321feb25cae69decd3e6b9a71d9f3d03babec11162ab063861"
+    },
+    {
+      "ten": "bang_ch5/do_phu.tex",
+      "kich_thuoc": 24293,
+      "sha256": "346a9059563e02df1998ab1df9cf21fabdc99717ab9a995171d4ea5fa903c0e8"
+    },
+    {
+      "ten": "bang_ch5/do_phu_tung_seed.csv",
+      "kich_thuoc": 45599,
+      "sha256": "fbe45638ded7cbf3452a57b25f329af82d6f5c3377238d1ac6c315517ee280c5"
+    },
+    {
+      "ten": "bang_ch5/do_phu_tung_seed.tex",
+      "kich_thuoc": 275762,
+      "sha256": "be57f316de8116116300c8554f00d53bec4e719c8c6bc73ab9a9a6aa3042b37e"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_4_so_lieu.csv",
+      "kich_thuoc": 5586,
+      "sha256": "1934224d6d3442e8ba7e5376e33b870ab4208a1429bfd7b1cc033f4ca7efc52e"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_4_so_lieu.tex",
+      "kich_thuoc": 12470,
+      "sha256": "ad0c7153fa21c0ca2bfabd84c265e21ee03d19faaa4f612ce65981a063878570"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_5_so_lieu.csv",
+      "kich_thuoc": 4602,
+      "sha256": "ea65ffab3c7255cdf7276be58c7491476d51d88d90e19a2dc22172f8f73eaa12"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_5_so_lieu.tex",
+      "kich_thuoc": 10114,
+      "sha256": "eec1310d0c67c73daf7d63ed566e58ae33c4bf265ed9ab3d20beef88df23db74"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_6_so_lieu.csv",
+      "kich_thuoc": 10586,
+      "sha256": "1a5a53f03a951183de3f17bd940fe5a03f701a944d83467d51306bde9ef4e2ce"
+    },
+    {
+      "ten": "bang_ch5/hinh_5_6_so_lieu.tex",
+      "kich_thuoc": 23756,
+      "sha256": "721fda12a7617fdddf9885aa1e572b86d9d89086fb62e2927f45eb70b1046917"
+    },
+    {
+      "ten": "bang_ch5/kb3_k_dat_nguong.csv",
+      "kich_thuoc": 575,
+      "sha256": "5221247787555150874da10705cb1d204c50db548bc680a0b9af5818a0478539"
+    },
+    {
+      "ten": "bang_ch5/kb3_k_dat_nguong.tex",
+      "kich_thuoc": 4297,
+      "sha256": "57a350a328f560a4ee87610161bb5e19f4e47276fc588791ca183f51aa0c4db6"
+    },
+    {
+      "ten": "bang_ch5/phu_luc_sai_so_dien_cuc.csv",
+      "kich_thuoc": 123446,
+      "sha256": "4b33ea64dfde3793275c1e871ec3c2a26865314a70e1aaa171f947fdc7ac480c"
+    },
+    {
+      "ten": "bang_ch5/phu_luc_sai_so_dien_cuc.tex",
+      "kich_thuoc": 194620,
+      "sha256": "faacc884c3a2b2e99368d028b3083a8912ca6af0238405fd2a4a021f6747b132"
+    },
+    {
+      "ten": "bang_ch5/ung_dung_de_xuat.csv",
+      "kich_thuoc": 733,
+      "sha256": "12869ed17aae27818a8a822a3ef3bbded83a91f70da8ea49574a2bc3ea6f899e"
+    },
+    {
+      "ten": "bang_ch5/ung_dung_de_xuat.tex",
+      "kich_thuoc": 1749,
+      "sha256": "c9296d41fa399ac3002910654b92478c490fbeafa167809c263056fe73fd7acf"
+    },
+    {
+      "ten": "bang_ch5/ung_dung_du_doan.csv",
+      "kich_thuoc": 154507,
+      "sha256": "cc757413dd8aa21af91be168c259eaf7fb3a8c46a28d87ce7dd277a75f86134d"
+    },
+    {
+      "ten": "bang_ch5/ung_dung_du_doan.tex",
+      "kich_thuoc": 266728,
+      "sha256": "105c2cdf1ce434b163f5e1d61ca6b28dce844cb7ac7a3cd6975e728b30c659b7"
+    },
+    {
+      "ten": "best/best_chung.joblib",
+      "kich_thuoc": 44278,
+      "sha256": "647712f81d0f43b782b12394fb261c499b3470b2545db6bef996788b354b7bcb"
+    },
+    {
+      "ten": "best/best_chung.json",
+      "kich_thuoc": 1517,
+      "sha256": "a44f727b0171be227eddd22ad30fb911039b3a9ac28f8e89956155b2c463ae52"
+    },
+    {
+      "ten": "best/best_co_khoang.joblib",
+      "kich_thuoc": 4470,
+      "sha256": "c0329685a3d52f7f3f5e36053e9293c8d6694f6b71d2b02e60eb49881bd6e21f"
+    },
+    {
+      "ten": "best/best_co_khoang.json",
+      "kich_thuoc": 1478,
+      "sha256": "ecabd25f9d2448befe1df47dde4e1f9a8c09ac69f41acf7883b44e3d38582e6e"
+    },
+    {
+      "ten": "best/best_KB1.joblib",
+      "kich_thuoc": 15564,
+      "sha256": "e7ba9556c179da42565864f59250c4740c9389e89bd22f778fb304c55c822be6"
+    },
+    {
+      "ten": "best/best_KB1.json",
+      "kich_thuoc": 1289,
+      "sha256": "70e0f88aadf2d0ee318214182ecbcc5f29c315fbf022717295e44e365adc94ec"
+    },
+    {
+      "ten": "best/best_KB2.joblib",
+      "kich_thuoc": 30032,
+      "sha256": "070730dae07aff12217140c523505b870ac49b35769f808e3f0109888a8b3060"
+    },
+    {
+      "ten": "best/best_KB2.json",
+      "kich_thuoc": 1284,
+      "sha256": "8f4204ba66768289bd90f4ed704c725a247ab513c3fc89490d14faf52d976a47"
+    },
+    {
+      "ten": "best/diem_cau_hinh.csv",
+      "kich_thuoc": 24590,
+      "sha256": "243323df4f7e1aea11edc793a7053b8aea5e6d26e0e5d2cd3f8d9e78f98c6775"
+    },
+    {
+      "ten": "best/xep_hang_chung.csv",
+      "kich_thuoc": 10981,
+      "sha256": "85c439f6682a881fbeded83903d17bd091a953740f5f9b5cc23cb7d6b9c1141f"
+    },
+    {
+      "ten": "best/xep_hang_co_khoang.csv",
+      "kich_thuoc": 3942,
+      "sha256": "2d2d49eca34a0ecd4793e54ce97bb712792509a315c7e6b677b7e7dc1808f1a5"
+    },
+    {
+      "ten": "best/xep_hang_KB1.csv",
+      "kich_thuoc": 8488,
+      "sha256": "ee2bd2bd837f95b2a0e18cace2909c7a90eef89e5fb6e66bfcba58259c7ea306"
+    },
+    {
+      "ten": "best/xep_hang_KB2.csv",
+      "kich_thuoc": 8410,
+      "sha256": "0482c56f856a56219ed5982a90524402fd81b1de3dc9fd3e8e8f3b24a08a26d2"
+    },
+    {
+      "ten": "chay_moi_gp.log",
+      "kich_thuoc": 103228,
+      "sha256": "b8b68c2c096db2bb7ee28d16d73fef0ec7b3a97d17fab91a84f781e767d8e6a3"
+    },
+    {
+      "ten": "chay_moi_tabm.log",
+      "kich_thuoc": 4639,
+      "sha256": "bcad919fecf549c5e5a34e38a585e1eb7ef446d5dd85c5bd0a93ba2e162b2350"
+    },
+    {
+      "ten": "chay_moi_tabpfn.log",
+      "kich_thuoc": 267953,
+      "sha256": "1513330d3fd83227d9f827fe7ff0b8e619df30bc622d6c7ccf49ecdb2f8a631e"
+    },
+    {
+      "ten": "gcdsim/do_nhay.csv",
+      "kich_thuoc": 1202,
+      "sha256": "e535eb4a109eb635135df6837afdd2b7cc4c5f4a806e7d75198c25762b7101fb"
+    },
+    {
+      "ten": "gcdsim/du_lieu_ao_480000.xlsx",
+      "kich_thuoc": 53520382,
+      "sha256": "e7f68c44b3d6dd83f2902ebf5e3d8dc4aa9615689fd8b125263f8e7576cab84a"
+    },
+    {
+      "ten": "gcdsim/hinh/hinh_csp_theo_J.png",
+      "kich_thuoc": 200008,
+      "sha256": "70351bc1cec72a51b2f8702245ffb65e70f7c6f64628081b00e967c2e6435f88"
+    },
+    {
+      "ten": "gcdsim/hinh/hinh_duong_gcd_ao.png",
+      "kich_thuoc": 155721,
+      "sha256": "2f2c5267307b47ca33f69c82c5e9ffeb917c53f3f8fde2202ac161182b47733f"
+    },
+    {
+      "ten": "gcdsim/hinh/hinh_phan_bo_mot_diem.png",
+      "kich_thuoc": 31829,
+      "sha256": "f057734802021bb7cb1aa451c680e5cc9d5866faa63e694e51e8d7ae92edbf71"
+    },
+    {
+      "ten": "gcdsim/hinh/hinh_ragone_goc_va_ao.png",
+      "kich_thuoc": 129217,
+      "sha256": "b00ad1c4bd9ab9ed418f7812d7e5347ee72a661613bdad4ef1ba5d431989d3ad"
+    },
+    {
+      "ten": "gcdsim/hinh/kiem_chung_tong_hop.csv",
+      "kich_thuoc": 392,
+      "sha256": "3059c7381c841200af0a917321fa08efb39f8d440cdbe7f6ee8d49ee1ffd27f4"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_10.pdf",
+      "kich_thuoc": 42880,
+      "sha256": "87b7f2b19680b3b1b06bd9fefc07d341c5041ab2651df06e6bb64dd0a4ba3de1"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_10.png",
+      "kich_thuoc": 212095,
+      "sha256": "df06ea7b5da49a04f05119cd1bc517508b1b274ae91e84b8f2fe8d8e9ee46ea5"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_2.pdf",
+      "kich_thuoc": 43783,
+      "sha256": "a441944edec6637147303354f8a4f0d942ef2d3b6e3c9626807cf7338677c611"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_2.png",
+      "kich_thuoc": 425861,
+      "sha256": "fe1874ce0c2e32ef12fe687b9d6da7f4221c8d5874ceaee22a6d5c164a8dafb7"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_3.pdf",
+      "kich_thuoc": 31043,
+      "sha256": "ac42df7f10195e86c2efadcd15141715700d0868320a1b10c4c8560e108329bc"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_3.png",
+      "kich_thuoc": 147217,
+      "sha256": "bfd3f85392b185cb1c080706c53822e798bc69b6ea18d05d406bc1050a4af1ab"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_4.pdf",
+      "kich_thuoc": 29868,
+      "sha256": "89cecaddfac0f13f510baaf667e8c82af0c3fbcc4ec7f99e795e1ef8a5250f29"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_4.png",
+      "kich_thuoc": 107048,
+      "sha256": "af968da2273d0a725447513d7704b8439d81ffcba75415bef4a6d180c1d77d66"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_5.pdf",
+      "kich_thuoc": 24363,
+      "sha256": "a7a313cd5a91e5a5c173eb7f24b8501c85e91d9e677b13bb007f55595a1afe99"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_5.png",
+      "kich_thuoc": 96553,
+      "sha256": "0a02a3351656fefb778ae2abb056c45f2946df6f31688c086d06144589976095"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_6.pdf",
+      "kich_thuoc": 42040,
+      "sha256": "102f2ffd130c6481eeb512755c478f214532b8c2c72d4cb3e41fd43645360ff4"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_6.png",
+      "kich_thuoc": 212825,
+      "sha256": "ff4bd5d18ab719528f0f51c09d16ef7152baf29e39e20df6b0af7babae1b2abd"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_9.pdf",
+      "kich_thuoc": 47295,
+      "sha256": "3cbd2c69eece650789ceeb6155fdabbe51dffbba07f4e61b7f337d316434adf7"
+    },
+    {
+      "ten": "hinh_ch5/hinh_5_9.png",
+      "kich_thuoc": 243579,
+      "sha256": "bd9874cb42edac7dd24d4e2ed313d312dbd7d00f3de25cc5f45de26346130bbf"
+    },
+    {
+      "ten": "ket_qua_kb1_kb4.csv",
+      "kich_thuoc": 17255732,
+      "sha256": "80a5dcce150c42b07166430e38b7d40f03451bf090fd4f7841ec0ca018f61445"
+    },
+    {
+      "ten": "moi_truong.json",
+      "kich_thuoc": 20160,
+      "sha256": "1876aaa006abf82cdb78d5768eeade349c9d23b512499e60ad1d5dcd8a9de5ec"
+    },
+    {
+      "ten": "so_sanh/csp_theo_J_luoi_chung.pdf",
+      "kich_thuoc": 63341,
+      "sha256": "2d568ed0d6bcaca36e218535fc3bb4b88aaa4c50f65c95fe16b2ac8050db83ce"
+    },
+    {
+      "ten": "so_sanh/csp_theo_J_luoi_chung.png",
+      "kich_thuoc": 267571,
+      "sha256": "0f8189db71e66c9f8bce183af66e6f175fdb481552b557b7f084b0e48d029680"
+    },
+    {
+      "ten": "so_sanh/du_doan_luoi.csv",
+      "kich_thuoc": 459570,
+      "sha256": "fea7b7d1ee39b95bfc9539710453fcba76581ff8e3ded82dea30b5ec6370a216"
+    },
+    {
+      "ten": "so_sanh/ragone_lien_tuc.pdf",
+      "kich_thuoc": 80542,
+      "sha256": "267fb9359f2c149995723583a9a8b6bcda5140ff16b2acf0130519d4b18754dd"
+    },
+    {
+      "ten": "so_sanh/ragone_lien_tuc.png",
+      "kich_thuoc": 334490,
+      "sha256": "68e57b4ee70248a0f5c648744aa3e7a61d54f5a95c57b26c6d8c9f1020ac8e83"
+    },
+    {
+      "ten": "so_sanh/tom_tat.csv",
+      "kich_thuoc": 1204,
+      "sha256": "136d2c7d3f2595a9c874a6169796e490ad230f42ec840c727daf7998c9f799d9"
+    },
+    {
+      "ten": "so_sanh/xac_suat_tot_nhat.pdf",
+      "kich_thuoc": 35912,
+      "sha256": "b28cfe66e6dcae39d400e681ffacfc18e97f7b7f7287554ef645332c774f586a"
+    },
+    {
+      "ten": "so_sanh/xac_suat_tot_nhat.png",
+      "kich_thuoc": 148111,
+      "sha256": "6b7eedf39995d3ba0e1e88cd6b20be9b5c285ba8b22c10115963c268902bc73a"
+    },
+    {
+      "ten": "so_sanh/xep_hang.csv",
+      "kich_thuoc": 145960,
+      "sha256": "fa3d09bc38f5bbac1ffc1458e3639effdfabd57d158dad2b629faec927bc60e8"
+    },
+    {
+      "ten": "thoi_gian_don_vi.csv",
+      "kich_thuoc": 146132,
+      "sha256": "5d56a363bdf43d0e330dd4466d7a50c9a7d5d30c915f026c82fb3d0e80abd2ee"
+    }
+  ]
+}

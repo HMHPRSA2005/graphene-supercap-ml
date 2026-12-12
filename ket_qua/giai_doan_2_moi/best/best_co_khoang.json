@@ -1,0 +1,54 @@
+{
+  "muc_tieu": "co_khoang",
+  "kb_danh_gia": [
+    "KB1",
+    "KB2"
+  ],
+  "ghi_chu": "khớp lại toàn bộ 48 số đo để sử dụng; độ tin cậy xem MAPE kiểm tra trong .json",
+  "cau_hinh": {
+    "mo_hinh": "gp_da_nhiem",
+    "cach": "A",
+    "n_ao": 0,
+    "sigma_lap": 0.03,
+    "kieu_ma_hoa": "onehot",
+    "cau_hinh_chon": "{\"gioi_han_hang\":null,\"n_ao_chon\":3,\"ngan_sach_chon\":null,\"rut_gon\":false}",
+    "tham_so": "{}"
+  },
+  "seed_khop": 0,
+  "diem": 28.290747581237397,
+  "chi_tiet_kb": {
+    "KB1": {
+      "MAPE_Csp": 11.646723944626245,
+      "MAPE_Csp_sd": 0.27730139744009513,
+      "MAPE_Pd": 14.938945829718843,
+      "MAPE_Pd_sd": 0.042638832672331296,
+      "diem": 13.292834887172544
+    },
+    "KB2": {
+      "MAPE_Csp": 64.8877528116105,
+      "MAPE_Csp_sd": 11.30247010673108,
+      "MAPE_Pd": 21.689567738993997,
+      "MAPE_Pd_sd": 0.13252934982495493,
+      "diem": 43.28866027530225
+    }
+  },
+  "so_seed": 10,
+  "ti_le_chon_tham_so": 1.0,
+  "so_ung_vien": 16,
+  "so_hang_hoc": 48,
+  "ho_tro_khoang": true,
+  "phien_ban": {
+    "python": "3.12.10",
+    "numpy": "2.5.3",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "torch": "2.15.0+cpu",
+    "gpytorch": "1.15.2",
+    "tabpfn": "10.2.0",
+    "tabm": "0.0.3"
+  },
+  "thoi_diem": "2026-11-26T03:27:07+00:00",
+  "nguon": "ket_qua\\giai_doan_1_moi\\ket_qua_kb1_kb4.csv"
+}

@@ -1,0 +1,15 @@
+% Cần \usepackage{array,booktabs}
+\begingroup
+\centering
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{\dimexpr0.160\linewidth-2.560\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.120\linewidth-1.920\tabcolsep\relax}}
+\toprule
+Mô hình & $\times10$ & $\times100$ & $\times1000$ & $\times10^4$ & σ 1\% & σ 5\% & σ 10\% \\
+\midrule
+SVR & 25,47 & 25,37 & 25,35 & 25,36 & 24,61 & 25,96 & 26,33 \\
+MLP & 33,42 & 32,46 & 34,21 & 38,54 & 34,54 & 33,26 & 31,90 \\
+GPR & 105,82 & 106,68 & 102,28 & 108,15 & 151,21 & 80,92 & 49,18 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Điểm tổng hợp (\%) của phương án C. Bốn cột đầu: hệ số sinh mẫu với σ lặp 3\%; ba cột sau: sai số lặp giả định với ×100 (σ 3\% chính là cột ×100).}
+\endgroup

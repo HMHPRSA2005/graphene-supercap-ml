@@ -1,0 +1,274 @@
+290 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.10
+291 INFO: Python: 3.12.10
+334 INFO: Platform: Windows-11-10.0.26320-SP0
+334 INFO: Python environment: D:\Project\ScientificProject\Code\.venv
+339 INFO: Removing temporary files and cleaning cache in C:\Users\Owner\AppData\Local\pyinstaller
+6611 WARNING: Failed to collect submodules for 'sklearn.externals.array_api_compat.dask.array' because importing 'sklearn.externals.array_api_compat.dask.array' raised: ModuleNotFoundError: No module named 'dask'
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+18647 INFO: Module search paths (PYTHONPATH):
+['D:\\Project\\ScientificProject\\Code',
+ 'C:\\Users\\Owner\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip',
+ 'C:\\Users\\Owner\\AppData\\Local\\Programs\\Python\\Python312\\DLLs',
+ 'C:\\Users\\Owner\\AppData\\Local\\Programs\\Python\\Python312\\Lib',
+ 'C:\\Users\\Owner\\AppData\\Local\\Programs\\Python\\Python312',
+ 'D:\\Project\\ScientificProject\\Code\\.venv',
+ 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages',
+ 'D:\\Project\\ScientificProject\\Code']
+19404 INFO: Appending 'datas' from .spec
+19419 INFO: checking Analysis
+19419 INFO: Building Analysis because Analysis-00.toc is non existent
+19419 INFO: Looking for Python shared library...
+19420 INFO: Using Python shared library: C:\Users\Owner\AppData\Local\Programs\Python\Python312\python312.dll
+19420 INFO: Running Analysis Analysis-00.toc
+19420 INFO: Target bytecode optimization level: 0
+19420 INFO: Initializing module dependency graph...
+19424 INFO: Initializing module graph hook caches...
+19441 INFO: Analyzing modules for base_library.zip ...
+21528 INFO: Processing standard module hook 'hook-heapq.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+22505 INFO: Processing standard module hook 'hook-encodings.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+23274 INFO: Processing standard module hook 'hook-math.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+25300 INFO: Processing standard module hook 'hook-pickle.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+29429 INFO: Caching module dependency graph...
+29488 INFO: Analyzing D:\Project\ScientificProject\Code\app\__main__.py
+29714 INFO: Processing standard module hook 'hook-numpy.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+30134 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+30139 INFO: SetuptoolsInfo: initializing cached setuptools info...
+31633 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+31976 INFO: Processing standard module hook 'hook-xml.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+32682 INFO: Processing standard module hook 'hook-_ctypes.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+33937 INFO: Processing standard module hook 'hook-platform.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+34405 INFO: Processing standard module hook 'hook-sysconfig.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+34672 INFO: Processing standard module hook 'hook-webbrowser.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+36378 INFO: Processing standard module hook 'hook-difflib.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+37730 INFO: Processing standard module hook 'hook-charset_normalizer.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+38134 INFO: Processing standard module hook 'hook-pandas.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+40919 INFO: Processing standard module hook 'hook-zoneinfo.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+41190 INFO: Processing standard module hook 'hook-scipy.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+42696 INFO: Processing standard module hook 'hook-torch.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+3274 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+62094 INFO: hook-torch: this torch build does not depend on MKL...
+64365 INFO: Processing standard module hook 'hook-matplotlib.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+65231 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+65864 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+66080 INFO: Processing standard module hook 'hook-PIL.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+66266 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+67162 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+67383 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+68589 INFO: Processing standard module hook 'hook-jinja2.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+69256 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+69388 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+69600 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+70551 INFO: Processing standard module hook 'hook-dateutil.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+72673 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+72684 INFO: Processing standard module hook 'hook-certifi.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+72922 INFO: Processing standard module hook 'hook-py.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+73596 INFO: Processing standard module hook 'hook-pygments.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+76233 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+76237 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+76245 INFO: Processing standard module hook 'hook-setuptools.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+76262 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+76303 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+76305 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+76315 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+76317 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+76601 INFO: Processing standard module hook 'hook-_osx_support.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+77070 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+77073 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+77085 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+77088 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+78630 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+78632 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+91643 INFO: Processing standard module hook 'hook-scipy.linalg.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+91846 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+103348 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+103689 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+106105 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+106947 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+108502 INFO: Processing standard module hook 'hook-pandas.io.formats.style.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+113783 INFO: Processing standard module hook 'hook-pandas.plotting.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+115510 INFO: Processing standard module hook 'hook-openpyxl.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+117412 INFO: Processing standard module hook 'hook-sqlite3.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+118111 INFO: Processing standard module hook 'hook-pandas.io.clipboard.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+118240 INFO: Processing standard module hook 'hook-fsspec.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+119339 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+122850 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+123337 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+128457 INFO: Processing standard module hook 'hook-urllib3.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+149350 INFO: Processing standard module hook 'hook-cloudpickle.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+166114 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+168033 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+174188 INFO: Processing standard module hook 'hook-PySide6.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+174569 INFO: Processing standard module hook 'hook-shiboken6.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+175426 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+189315 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+277790 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+296122 INFO: Processing standard module hook 'hook-matplotlib.backends.backend_qtagg.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+296131 INFO: Processing standard module hook 'hook-matplotlib.backends.qt_compat.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+296133 INFO: hook-matplotlib.backends.qt_compat: selected 'PySide6' as Qt bindings because hook for 'PySide6' has been run before.
+296144 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+301893 INFO: Processing standard module hook 'hook-sklearn.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+303000 INFO: Processing standard module hook 'hook-sklearn.utils.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+303752 INFO: Processing standard module hook 'hook-narwhals.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+307272 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+307433 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+307477 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+307772 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+308416 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+317876 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+318072 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+318415 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+318816 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+319036 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+321483 INFO: Processing standard module hook 'hook-sklearn.tree.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+322068 INFO: Processing standard module hook 'hook-linear_operator.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+324070 INFO: Analyzing hidden import 'ml.bang_bao_cao_gon'
+324084 INFO: Analyzing hidden import 'ml.chay_kb1_kb4'
+324101 INFO: Analyzing hidden import 'ml.chay_kb5'
+324120 INFO: Analyzing hidden import 'ml.dong_goi'
+324131 INFO: Analyzing hidden import 'ml.giai_doan_2'
+324145 INFO: Analyzing hidden import 'ml.so_sanh'
+324172 INFO: Analyzing hidden import 'ml.ve_hinh_kb5_bao_cao'
+324177 INFO: Analyzing hidden import 'sklearn._build_utils'
+324179 INFO: Analyzing hidden import 'sklearn._build_utils.tempita'
+324183 INFO: Analyzing hidden import 'sklearn._build_utils.version'
+324184 INFO: Analyzing hidden import 'sklearn._cyutility'
+324184 INFO: Analyzing hidden import 'sklearn._min_dependencies'
+324186 INFO: Analyzing hidden import 'sklearn.calibration'
+324220 INFO: Analyzing hidden import 'sklearn.conftest'
+324275 INFO: Processing pre-safe-import-module hook 'hook-platformdirs.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+324278 INFO: Setuptools: 'platformdirs' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.platformdirs'!
+324632 INFO: Analyzing hidden import 'sklearn.cross_decomposition'
+324650 INFO: Analyzing hidden import 'sklearn.datasets.data'
+324651 INFO: Analyzing hidden import 'sklearn.datasets.descr'
+324652 INFO: Analyzing hidden import 'sklearn.datasets.images'
+324652 INFO: Analyzing hidden import 'sklearn.ensemble._hist_gradient_boosting.utils'
+324657 INFO: Processing standard module hook 'hook-lightgbm.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+325354 INFO: Analyzing hidden import 'sklearn.experimental'
+325354 INFO: Analyzing hidden import 'sklearn.experimental.enable_halving_search_cv'
+325356 INFO: Analyzing hidden import 'sklearn.experimental.enable_hist_gradient_boosting'
+325359 INFO: Analyzing hidden import 'sklearn.experimental.enable_iterative_imputer'
+325698 INFO: Analyzing hidden import 'sklearn.externals.array_api_compat.common._fft'
+325711 INFO: Analyzing hidden import 'sklearn.externals.array_api_compat.numpy.fft'
+325717 INFO: Analyzing hidden import 'sklearn.externals.array_api_compat.torch.fft'
+325722 INFO: Analyzing hidden import 'sklearn.externals.array_api_compat.torch.linalg'
+325732 INFO: Analyzing hidden import 'sklearn.externals.array_api_extra._lib._backends'
+325736 INFO: Analyzing hidden import 'sklearn.externals.array_api_extra._lib._testing'
+325737 INFO: Analyzing hidden import 'sklearn.externals.conftest'
+325738 INFO: Analyzing hidden import 'sklearn.feature_selection'
+325845 INFO: Analyzing hidden import 'sklearn.inspection'
+325940 INFO: Analyzing hidden import 'sklearn.kernel_approximation'
+325980 INFO: Analyzing hidden import 'sklearn.kernel_ridge'
+325988 INFO: Analyzing hidden import 'sklearn.metrics._pairwise_distances_reduction._datasets_pair'
+325989 INFO: Analyzing hidden import 'sklearn.metrics._pairwise_distances_reduction._middle_term_computer'
+325990 INFO: Analyzing hidden import 'sklearn.naive_bayes'
+326032 INFO: Analyzing hidden import 'sklearn.neighbors._partition_nodes'
+326033 INFO: Analyzing hidden import 'sklearn.neighbors._quad_tree'
+326033 INFO: Analyzing hidden import 'sklearn.random_projection'
+326047 INFO: Analyzing hidden import 'sklearn.semi_supervised'
+326080 INFO: Analyzing hidden import 'sklearn.svm._newrand'
+326081 INFO: Analyzing hidden import 'sklearn.tree._partitioner'
+326082 INFO: Analyzing hidden import 'sklearn.tree._utils'
+326083 INFO: Analyzing hidden import 'sklearn.utils._cython_blas'
+326083 INFO: Analyzing hidden import 'sklearn.utils._heap'
+326084 INFO: Analyzing hidden import 'sklearn.utils._mocking'
+326099 INFO: Analyzing hidden import 'sklearn.utils._sorting'
+326100 INFO: Analyzing hidden import 'sklearn.utils._test_common'
+326102 INFO: Analyzing hidden import 'sklearn.utils._test_common.instance_generator'
+326181 INFO: Analyzing hidden import 'sklearn.utils._typedefs'
+326182 INFO: Analyzing hidden import 'sklearn.utils._vector_sentinel'
+326182 INFO: Analyzing hidden import 'sklearn.utils._weight_vector'
+326183 INFO: Analyzing hidden import 'sklearn.utils.estimator_checks'
+326442 INFO: Analyzing hidden import 'scipy._lib.array_api_compat.numpy'
+326443 ERROR: Hidden import 'scipy._lib.array_api_compat.numpy' not found
+326443 INFO: Analyzing hidden import 'scipy.linalg.cython_blas'
+326443 INFO: Analyzing hidden import 'scipy.linalg.cython_lapack'
+326444 INFO: Analyzing hidden import 'gpytorch.priors.wishart_prior'
+326451 INFO: Analyzing hidden import 'gpytorch.test'
+326452 INFO: Analyzing hidden import 'gpytorch.test.base_keops_test_case'
+326468 INFO: Analyzing hidden import 'gpytorch.test.base_kernel_test_case'
+326479 INFO: Analyzing hidden import 'gpytorch.test.base_likelihood_test_case'
+326486 INFO: Analyzing hidden import 'gpytorch.test.base_mean_test_case'
+326490 INFO: Analyzing hidden import 'gpytorch.test.model_test_case'
+326501 INFO: Analyzing hidden import 'gpytorch.test.utils'
+326503 INFO: Analyzing hidden import 'gpytorch.test.variational_test_case'
+326524 INFO: Analyzing hidden import 'gpytorch.utils.broadcasting'
+326527 INFO: Analyzing hidden import 'gpytorch.utils.cholesky'
+326528 INFO: Analyzing hidden import 'gpytorch.utils.getitem'
+326531 INFO: Analyzing hidden import 'gpytorch.utils.lanczos'
+326532 INFO: Analyzing hidden import 'gpytorch.utils.permutation'
+326534 INFO: Analyzing hidden import 'gpytorch.utils.sparse'
+326536 INFO: Analyzing hidden import 'gpytorch.utils.toeplitz'
+326537 INFO: Analyzing hidden import 'linear_operator.test'
+326537 INFO: Analyzing hidden import 'linear_operator.test.base_test_case'
+326542 INFO: Analyzing hidden import 'linear_operator.test.linear_operator_test_case'
+326633 INFO: Analyzing hidden import 'linear_operator.test.utils'
+326636 INFO: Processing module hooks (post-graph stage)...
+341850 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+341852 INFO: Matplotlib backend selection method: user-provided name(s)
+343081 INFO: Selected matplotlib backends: ['Agg', 'QtAgg']
+343081 INFO: Extra dists for selected matplotlib backends: []
+344050 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+347782 WARNING: Hidden import "scipy.special._cdflib" not found!
+347864 INFO: Processing standard module hook 'hook-tzdata.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+348854 INFO: Performing binary vs. data reclassification (1440 entries)
+349273 INFO: Looking for ctypes DLLs
+349757 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\_inductor\codecache.py - only basenames are supported with ctypes imports!
+350429 INFO: Analyzing run-time hooks ...
+350499 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350502 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350506 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350512 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350515 INFO: Including run-time hook 'pyi_rth_pyside6.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350518 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+350521 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks'
+350528 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+350852 INFO: Creating base_library.zip...
+350891 INFO: Looking for dynamic libraries
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(package)
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(package)
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(package)
+D:\Project\ScientificProject\Code\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+374863 INFO: Extra DLL search directories (AddDllDirectory): ['D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\shiboken6', 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\torch\\lib', 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\numpy.libs', 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\scipy.libs', 'D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\pandas.libs']
+374863 INFO: Extra DLL search directories (PATH): ['D:\\Project\\ScientificProject\\Code\\.venv\\Lib\\site-packages\\PySide6']
+384069 INFO: Warnings written to D:\Project\ScientificProject\Code\build\GCDPredict\warn-GCDPredict.txt
+385630 INFO: Graph cross-reference written to D:\Project\ScientificProject\Code\build\GCDPredict\xref-GCDPredict.html
+386117 INFO: checking PYZ
+386117 INFO: Building PYZ because PYZ-00.toc is non existent
+386118 INFO: Building PYZ (ZlibArchive) D:\Project\ScientificProject\Code\build\GCDPredict\PYZ-00.pyz
+396714 INFO: Building PYZ (ZlibArchive) D:\Project\ScientificProject\Code\build\GCDPredict\PYZ-00.pyz completed successfully.
+396935 INFO: checking PKG
+396935 INFO: Building PKG because PKG-00.toc is non existent
+396935 INFO: Building PKG (CArchive) GCD-Predict.pkg
+397125 INFO: Building PKG (CArchive) GCD-Predict.pkg completed successfully.
+397129 INFO: Bootloader D:\Project\ScientificProject\Code\.venv\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+397129 INFO: checking EXE
+397129 INFO: Building EXE because EXE-00.toc is non existent
+397129 INFO: Building EXE from EXE-00.toc
+397130 INFO: Copying bootloader EXE to D:\Project\ScientificProject\Code\build\GCDPredict\GCD-Predict.exe
+397386 INFO: Copying icon to EXE
+397519 INFO: Copying 0 resources to EXE
+397519 INFO: Embedding manifest in EXE
+397632 INFO: Appending PKG archive to EXE
+397880 INFO: Fixing EXE headers
+404576 INFO: Building EXE from EXE-00.toc completed successfully.
+404663 INFO: checking COLLECT
+404663 INFO: Building COLLECT because COLLECT-00.toc is non existent
+404663 INFO: Removing dir D:\Project\ScientificProject\Code\dist\GCD-Predict
+405713 INFO: Building COLLECT COLLECT-00.toc
+415640 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+415793 INFO: Build complete! The results are available in: D:\Project\ScientificProject\Code\dist
+Best trong D:\Project\ScientificProject\Code\ket_qua\giai_doan_2_gon\best: ['gp_da_nhiem', 'svr']; gói nặng đóng gói: ['gpytorch', 'linear_operator', 'torch']
+Đã tạo D:\Project\ScientificProject\Code\dist\GCD-Predict_win64.zip (255.5 MB)
