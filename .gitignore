@@ -12,3 +12,6 @@ san_pham_*.zip
 ket_qua/**/*.zip
 ket_qua/**/ung_dung/
 ket_qua/thu_*/
+# Đầu ra build ứng dụng desktop GCD-Predict (sinh lại bằng app/build_exe.ps1)
+build/
+dist/

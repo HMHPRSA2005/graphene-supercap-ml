@@ -24,9 +24,9 @@ import pandas as pd
 
 from . import vat_ly
 from .danh_gia import khong_hop_le, khoang_95
-from .du_doan import (TEN_DO_THI, TEN_NEN, _canh_bao_noi_suy, khop_toan_bo)
+from .du_doan import _canh_bao_noi_suy, khop_toan_bo
 from .du_lieu import doc_so_lieu
-from .mo_hinh_ml import TEN_MO_HINH
+from .thuc_nghiem import MO_HINH_NEN, TEN_MO_HINH
 
 GHI_CHU = "Khớp lại để sử dụng; độ tin cậy dự đoán xem kết quả KB1/KB2."
 NGUON_SD = "Khoảng dự đoán biên 95% từ sd mô hình"
@@ -301,8 +301,7 @@ def ve_hinh(du_doan, xep, bang_that, thu_muc, mien, cach):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--thu-muc", type=Path, default=Path("ket_qua/thu"))
-    parser.add_argument("--mo-hinh", nargs="+", choices=tuple(t for t in (*TEN_MO_HINH, *TEN_NEN, *TEN_DO_THI)
-                                                          if t != "tb_theo_muc"),
+    parser.add_argument("--mo-hinh", nargs="+", choices=tuple(t for t in TEN_MO_HINH if t != "tb_theo_muc"),
                         default=["gpr", "chon_dang_ham", "mlp"])
     parser.add_argument("--cach", choices=("A", "B", "C", "D"), default="A")
     parser.add_argument("--n-ao", type=int, default=100)
@@ -336,7 +335,7 @@ def main(argv=None):
             b["mo_hinh"], b["cach"], b["seed"] = ten, args.cach, seed
             cac_bang.append(b)
             # Không trộn phân tán seed với sd; A + mô hình tất định không có dải.
-            if mo_hinh.ho_tro_khoang or (args.cach == "A" and ten in (*TEN_NEN, "ridge", "svr")):
+            if mo_hinh.ho_tro_khoang or (args.cach == "A" and ten in (*MO_HINH_NEN, "ridge", "svr")):
                 break
         g = _gom_seed(cac_bang, args.cach)
         g = g.drop(columns="seed")

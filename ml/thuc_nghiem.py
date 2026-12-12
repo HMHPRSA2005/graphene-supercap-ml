@@ -9,11 +9,12 @@ import numpy as np
 
 from . import danh_gia, du_lieu, mo_hinh_ml, mo_hinh_nen, tang_cuong, vat_ly
 from .gng_r import LUOI_DO_THI, MoHinhDoThi
+from .mo_hinh_moi import LOP_MO_HINH_MOI, LUOI_MOI, TOI_DA_HANG_MOI
 from .cau_hinh import ma_cau_hinh_chon
 
 COT_KET_QUA = "nhom kb ma_lan_chia mo_hinh cach n_ao sigma_lap seed kieu_ma_hoa k chinh_sach ratio muc J Csp Csp_hat Vbar Vbar_hat Ed Ed_hat Pd Pd_hat logCsp_sd logVbar_sd Csp_L95 Csp_U95 khong_hop_le tham_so cau_hinh_chon so_hang_hoc t_sinh_s t_hoc_s t_du_doan_s".split()
 MO_HINH_NEN = ("ham_mu", "chon_dang_ham", "tb_hinh_hoc", "tb_theo_muc")
-TEN_MO_HINH = (*MO_HINH_NEN, *mo_hinh_ml.TEN_MO_HINH, *LUOI_DO_THI)
+TEN_MO_HINH = (*MO_HINH_NEN, *mo_hinh_ml.TEN_MO_HINH, *LUOI_MOI, *LUOI_DO_THI)
 
 
 def tao_mo_hinh_theo_ten(ten, tham_so=None, kieu_ma_hoa="onehot", lam=1.0, seed=0):
@@ -26,6 +27,8 @@ def tao_mo_hinh_theo_ten(ten, tham_so=None, kieu_ma_hoa="onehot", lam=1.0, seed=
         return mo_hinh_nen.MoHinhTrungBinhTheoMuc()
     if ten in mo_hinh_ml.TEN_MO_HINH:
         return mo_hinh_ml.tao_mo_hinh(ten, tham_so, kieu_ma_hoa=kieu_ma_hoa, lam=lam, seed=seed)
+    if ten in LOP_MO_HINH_MOI:
+        return LOP_MO_HINH_MOI[ten](tham_so, kieu_ma_hoa=kieu_ma_hoa, lam=lam, seed=seed)
     if ten in LUOI_DO_THI:
         if kieu_ma_hoa != "onehot":
             raise ValueError("Mô hình đồ thị hiện chỉ hỗ trợ onehot; không áp dụng KB4")
@@ -39,6 +42,8 @@ def luoi_cua(ten, rut_gon=False):
         luoi = [{}]
     elif ten in mo_hinh_ml.LUOI:
         luoi = mo_hinh_ml.LUOI[ten]
+    elif ten in LUOI_MOI:
+        luoi = LUOI_MOI[ten]
     elif ten in LUOI_DO_THI:
         luoi = LUOI_DO_THI[ten]
     else:
@@ -47,7 +52,7 @@ def luoi_cua(ten, rut_gon=False):
 
 
 def toi_da_hang(ten):
-    return mo_hinh_ml.TOI_DA_HANG.get(ten)
+    return mo_hinh_ml.TOI_DA_HANG.get(ten, TOI_DA_HANG_MOI.get(ten))
 
 
 def _tap_hoc(that, cau_hinh, ten, seed, gioi_han_hang=None):

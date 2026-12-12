@@ -1,0 +1,5 @@
+# Cài torch bản CPU trước bằng: pip install "torch>=2.5" --index-url https://download.pytorch.org/whl/cpu
+torch>=2.5
+gpytorch>=1.15
+tabpfn>=10.2,<11
+tabm>=0.0.3

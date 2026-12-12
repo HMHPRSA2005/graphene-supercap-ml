@@ -33,13 +33,19 @@ from .tang_cuong import CauHinhTangCuong
 GHI_CHU = "khớp lại toàn bộ 48 số đo để sử dụng; độ tin cậy xem MAPE kiểm tra trong .json"
 KHOA = ["mo_hinh", "cach", "n_ao", "sigma_lap", "kieu_ma_hoa", "cau_hinh_chon"]
 MUC_TIEU = {"KB1": ("KB1",), "KB2": ("KB2",), "chung": ("KB1", "KB2"), "co_khoang": ("KB1", "KB2")}
-CO_KHOANG = ("gpr",)
-THU_VIEN = ("numpy", "pandas", "scipy", "scikit-learn", "joblib")
+CO_KHOANG = ("gpr", "gpr_lai", "gp_da_nhiem", "tabpfn")
+THU_VIEN = ("numpy", "pandas", "scipy", "scikit-learn", "joblib",
+            "torch", "gpytorch", "tabpfn", "tabm")
 
 
 def _phien_ban():
-    return {"python": platform.python_version(),
-            **{t: importlib.metadata.version(t) for t in THU_VIEN}}
+    kq = {"python": platform.python_version()}
+    for t in THU_VIEN:
+        try:
+            kq[t] = importlib.metadata.version(t)
+        except importlib.metadata.PackageNotFoundError:
+            kq[t] = None
+    return kq
 
 
 def _ma_day_du(bang):

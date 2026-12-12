@@ -16,8 +16,9 @@ from .cau_hinh import khoa_don_vi, liet_ke_don_vi
 from .chay_kb1_kb4 import diem_kiem_tra, doc_tien_do, ghi_json_nguyen_tu
 from .du_lieu import doc_so_lieu
 
-NHOM_CHINH = ("chinh", "du_lieu_ao", "so_mau", "sigma", "kb3", "kb4")
-THU_VIEN = ("numpy", "pandas", "scipy", "scikit-learn", "joblib", "matplotlib", "openpyxl")
+NHOM_CHINH = ("chinh", "du_lieu_ao", "so_mau", "sigma", "kb3", "kb4", "moi")
+THU_VIEN = ("numpy", "pandas", "scipy", "scikit-learn", "joblib", "matplotlib", "openpyxl",
+            "torch", "gpytorch", "tabpfn", "tabm")
 
 
 def phien_ban():
@@ -52,9 +53,12 @@ def xlsx_nguyen_ven(tep):
 def tien_do(thu_muc):
     bang = doc_so_lieu()
     _, da_co = doc_tien_do(Path(thu_muc) / "ket_qua_kb1_kb4.csv")
+    # Bản rút gọn (ml.rut_gon) chỉ kiểm các mô hình được giữ.
+    from .rut_gon import doc_danh_sach
+    giu = doc_danh_sach(thu_muc)
     ket_qua = {}
     for nhom in (*NHOM_CHINH, "thu"):
-        viec = liet_ke_don_vi(bang, nhom)
+        viec = liet_ke_don_vi(bang, nhom, mo_hinh=giu)
         diem = diem_kiem_tra(bang, viec)
         du = sum(all(da_co.get((*khoa_don_vi(d), s)) == diem[khoa_don_vi(d)]
                      for s in d["seeds"]) for d in viec)
@@ -80,6 +84,8 @@ def muc_thieu(thu_muc, tien_do_nhom):
     for nhom in NHOM_CHINH:
         g = tien_do_nhom[nhom]
         if g["da_du"] != g["can_co"]:
+            if nhom == "moi":
+                thieu.append("Phiên 3 — chạy ô chuẩn bị checkpoint TabPFN v2 và ô «Nhóm moi».")
             thieu.append(f"{nhom} chưa đủ; chạy python -X utf8 -m ml.chay_kb1_kb4 --nhom {nhom} --thu-muc \"{r}\" --n-jobs -1")
     yeu_cau = [(f"best/best_{m}.{d}", "ml.luu_best")
                for m in ("KB1", "KB2", "chung", "co_khoang") for d in ("joblib", "json")]

@@ -33,7 +33,8 @@ def ghi_json_nguyen_tu(duong_dan, noi_dung):
 def ghi_moi_truong(duong_dan_thu_muc, cli=None, argv=None, **tuy_chon):
     """Ghi nối lịch sử môi trường cho từng lần gọi cả hai CLI."""
     phien_ban = {}
-    for ten in ("numpy", "pandas", "scipy", "scikit-learn", "joblib", "matplotlib", "openpyxl"):
+    for ten in ("numpy", "pandas", "scipy", "scikit-learn", "joblib", "matplotlib", "openpyxl",
+                "torch", "gpytorch", "tabpfn", "tabm"):
         try:
             phien_ban[ten] = importlib.metadata.version(ten)
         except importlib.metadata.PackageNotFoundError:

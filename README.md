@@ -1,6 +1,6 @@
 # Dự đoán điện cực siêu tụ
 
-Dự đoán **Csp** (F/g), điện thế xả trung bình **V̄** (V), suy **Ed** (Wh/kg), **Pd** (W/kg), thời gian xả; so sánh 8 điện cực tại **cùng mật độ dòng J (A/g)**. Ứng dụng là CLI trong terminal, không phải giao diện web. Python 3.10+ (local đang dùng 3.12), NumPy 2.0+; mọi lệnh dưới đây chạy từ **Code/**.
+Dự đoán **Csp** (F/g), điện thế xả trung bình **V̄** (V), suy **Ed** (Wh/kg), **Pd** (W/kg), thời gian xả; so sánh 8 điện cực tại **cùng mật độ dòng J (A/g)**. Có hai cách dùng: CLI trong terminal (nhóm ML) và **ứng dụng desktop GCD-Predict** cho nhóm Vật lý kỹ thuật (mục Giai đoạn 2.5). Python 3.10+ (local đang dùng 3.12), NumPy 2.0+; mọi lệnh dưới đây chạy từ **Code/**.
 
 Nguồn mục tiêu, số liệu, công thức: **“Dữ liệu điện hóa.docx” — NTM.Hồng & LD.Phúc**. 
 
@@ -14,12 +14,21 @@ flowchart LR
     D --> E[Giai đoạn 2: nhận trên máy local]
     E --> F[Ứng dụng terminal: dự đoán / Ragone / đề xuất đo]
     E --> G[Tư liệu Chương 5 vào ket_qua_ch5 của báo cáo]
+    E --> H[App desktop GCD-Predict: bàn giao nhóm Vật lý kỹ thuật]
 ```
 
 - **Giai đoạn 1 chỉ là Colab**. Các lượt kết nối trong nó gọi là **Phiên 1/2/3**.
 - **Giai đoạn 2 chỉ là máy local**: nhận sản phẩm Colab, dùng mô hình, chép bảng/hình rồi hoàn thiện nội dung báo cáo.
 - Nhóm `thu` là **chạy thử local**, không phải một giai đoạn và không phải kết quả đầy đủ.
 - Không có kết quả huấn luyện/đánh giá được khẳng định trước khi thực sự chạy. ZIP chạy thử thiếu không dùng để kết luận luận văn.
+
+## Tải ứng dụng GCD-Predict (Windows 64-bit)
+
+1. Vào [Releases](https://github.com/HMHPRSA2005/graphene-supercap-ml/releases/latest), tải **GCD-Predict_win64.zip**.
+2. **Giải nén** file zip (không chạy exe trực tiếp bên trong zip).
+3. Mở `GCD-Predict.exe` trong thư mục vừa giải nén. Không cần cài Python.
+
+Nếu Windows báo *"Windows protected your PC"* (ứng dụng chưa có chữ ký số): bấm **More info → Run anyway**. Hướng dẫn dùng chi tiết: `HUONG_DAN_SU_DUNG.md` trong thư mục ứng dụng.
 
 ## Cấu trúc và dữ liệu
 
@@ -65,7 +74,7 @@ python -X utf8 -m gcdsim.do_nhay data/so_lieu_GCD.xlsx ket_qua/gcdsim/do_nhay.cs
 |---|---|---|
 | **Phiên 1** | `chinh`, `du_lieu_ao` | `ml.luu_best` → `THU_MUC/best/` bản đầu |
 | **Phiên 2** | `so_mau` (10/100/1000/10000), `sigma` | `ml.luu_best` cập nhật |
-| **Phiên 3** | `kb3`, `kb4`, `ml.so_sanh`, `ml.ve_hinh_ch5 --ung-dung`, `ml.luu_best` | Bảng/hình, best cuối, đóng gói và tải ZIP |
+| **Phiên 3** | `kb3`, `kb4`, `moi` (4 mô hình mới, cần `requirements-moi.txt`), `ml.so_sanh`, `ml.ve_hinh_ch5 --ung-dung`, `ml.luu_best` | Bảng/hình, best cuối, đóng gói và tải ZIP |
 
 **Chạy lại cùng lệnh/cùng thư mục = tiếp tục**, bỏ qua đơn vị đủ mọi seed. Mỗi đơn vị là lần chia × mô hình × cách sinh × số mẫu × sigma × cấu hình chọn tham số; giữ đủ 10 seed. Nhóm có đơn vị trùng chỉ tính một lần, không dựa vào cột `nhom` (cột này giữ nhóm ghi đầu tiên). Không chạy hai CLI đồng thời ghi cùng CSV. Mỗi phiên mới chạy lại Thiết lập 1–4 rồi nhảy tới ô đang dở.
 
@@ -103,7 +112,8 @@ Kiểm bộ nhớ riêng khi `tao_tap_hoc` sinh toàn bộ 48 điểm cách C ×
 | sigma | 360 | ~2,8 giờ (ước lượng cũ) |
 | kb3 | 400 | ~2,2 giờ (ước lượng cũ) |
 | kb4 | 128 | ~0,5 giờ (ước lượng cũ) |
-| **Tổng** | **2104** | **~15,3 giờ**, chưa gồm ghi GCD-Sim/đóng gói |
+| moi | 329 | đo local: GP ~21 phút (8 luồng), TabPFN ~54 phút (14 luồng), TabM chiếm phần lớn; xem [HUONG_DAN_TRAIN_LAI.md](HUONG_DAN_TRAIN_LAI.md) |
+| **Tổng** | **2433** | **~15,3 giờ** cho sáu nhóm cũ + nhóm `moi` (đo local ở dòng trên), chưa gồm ghi GCD-Sim/đóng gói |
 
 Phiên 1 ~5,5 giờ; **Phiên 2 ~7,1 giờ** (chưa vượt mốc ~10 giờ nên không tách ×10000 thành phiên riêng); Phiên 3 ~2,7 giờ + sinh bảng/hình/đóng gói. Colab thay CPU/hạn mức có thể chậm hơn đáng kể; luôn theo ETA thực tế, dừng/kết nối lại và resume cùng thư mục nếu cần. Các nhóm độc lập không có nghĩa là được chạy đồng thời ghi cùng CSV.
 
@@ -239,6 +249,27 @@ Best được kiểm phiên bản như `ml.du_doan`: **khớp lại để sử d
 
 Nếu sinh lại `ml.ve_hinh_ch5 --thu-muc ket_qua --ung-dung` hoặc `ml.so_sanh`, chạy lại `ml.giai_doan_2 bao_cao ...` để cập nhật bản chép. Hình 5.9–5.10 từ `ve_hinh_ch5` mặc định GPR cách A, không tự nhận là hình từ best; dự đoán best ở `ung_dung/`.
 
+### 5. Ứng dụng desktop GCD-Predict — bàn giao cho nhóm Vật lý kỹ thuật
+
+Giao diện PySide6 trong `app/` dùng chung các hàm `ml/` (không tính lại công thức) với 4 best trong `ket_qua/giai_doan_2/best/`: dự đoán một điện cực theo I (mA) hoặc J (A/g) có nhãn **đã đo / nội suy / NGOẠI SUY**, so sánh 8 điện cực cùng J, chọn mức dòng theo vùng ứng dụng (Δt, Pd, Ed), xem 48 số đo, xuất Excel/CSV/PNG. Hướng dẫn cho người dùng cuối: [app/HUONG_DAN_SU_DUNG.md](app/HUONG_DAN_SU_DUNG.md).
+
+| Tệp | Vai trò |
+|---|---|
+| `app/dich_vu.py` | Lớp dịch vụ không phụ thuộc Qt; test ở `tests/test_app_dich_vu.py` |
+| `app/cua_so.py`, `app/bieu_do.py`, `app/__main__.py` | Cửa sổ, đồ thị matplotlib nhúng, điểm vào `python -m app` và chế độ `--tu-kiem` |
+| `app/GCDPredict.spec`, `app/build_exe.ps1` | Đóng gói PyInstaller onedir → `dist/GCD-Predict_win64.zip` (có `mo_hinh/` chép từ best Giai đoạn 2) |
+| `requirements-app.txt` | Môi trường build; ghim NumPy/scikit-learn trùng phiên bản trong `best_*.json` |
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-app.txt
+.venv\Scripts\python.exe -X utf8 -m app                       # chạy từ mã nguồn
+powershell -ExecutionPolicy Bypass -File app\build_exe.ps1     # build exe + ZIP bàn giao
+dist\GCD-Predict\GCD-Predict.exe --tu-kiem                    # tự kiểm bản đóng gói → dist\GCD-Predict\tu_kiem.txt
+```
+
+Bàn giao **`dist/GCD-Predict_win64.zip`**; người nhận giải nén rồi mở `GCD-Predict.exe`, không cần Python. Khi có best mới: chạy lại `ml.luu_best`/`ml.giai_doan_2 nhan`, build lại, hoặc chép cặp `best_*.joblib/json` vào `mo_hinh\` của bản đã cài. Ứng dụng kế thừa mọi giới hạn ở trên: khớp lại để sử dụng, không phải kết quả kiểm tra; giá trị vật liệu trong hệ ba điện cực.
+
 ## Tùy chọn — chạy thử local trước khi lên Colab
 
 Không cần huấn luyện đầy đủ trên máy cá nhân. Nhóm `thu` dùng 2 seed, lưới rút gọn, đại diện mỗi kịch bản. Ví dụ kiểm đường đi với GPR, một seed và 4 đơn vị đầu (KB1/KB2):
@@ -269,6 +300,7 @@ python -X utf8 -m pytest -q tests
 | `sigma` / KB1, KB2 | Sai số lặp 1/3/5/10% | Hình 5.5 |
 | `kb3` / KB3 | Giữ k=1..5 mức thấp nhất/trải đều | Hình 5.6; bảng k đạt ngưỡng |
 | `kb4` / KB4 | Giới hạn chuyển sang tỉ lệ chưa đo | Bảng 5.6 |
+| `moi` / KB1, KB2 | 4 mô hình mới so với SVR/baseline cùng giao thức: `gpr_lai` (đường cong vật lý + GPR phần dư), `gp_da_nhiem` (GP đa nhiệm), `tabpfn` (TabPFN v2), `tabm` (TabM với GCD-Sim ×100/×1000) | `best/xep_hang_*.csv`; hướng dẫn chạy: [HUONG_DAN_TRAIN_LAI.md](HUONG_DAN_TRAIN_LAI.md) |
 | Khoảng dự đoán | PICP/W_rel trên điểm thật bị giấu | `do_phu.tex`, `do_phu_tung_seed.tex` |
 | `ml.ve_hinh_ch5 --ung-dung` | Ragone/đề xuất đo minh họa khớp toàn bộ | Hình 5.9–5.10, bảng `ung_dung_*` |
 | `ml.so_sanh` | 8 điện cực cùng J, không suy tỉ lệ tối ưu ngoài miền đã đo | CSV + PDF trong `so_sanh/`, bản chép `so_sanh_*.pdf` |

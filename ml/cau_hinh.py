@@ -6,7 +6,7 @@ không sinh mẫu; nhờ đó cấu hình thật trùng giữa các nhóm chỉ 
 lấy mẫu con GPR (300 hàng) và SVR (theo TOI_DA_HANG). Các mô hình khác
 giữ đủ dữ liệu, dùng ngân sách bước tối ưu của chính mô hình; không cắt
 lưới, seed hay lần chia. so_hang_hoc ghi số hàng thực dùng.
-Vòng nội bộ dùng cùng ngân sách cho mọi tổ hợp: MLP 2000 bước Adam,
+Vòng nội bộ dùng cùng ngân sách cho mọi tổ hợp: MLP 2000 bước,
 đồ thị 4000 mẫu trình bày; học ngoài giữ mặc định 6000 bước / 20000 mẫu.
 Đồ thị chỉ giữ ở phu_luc_do_thi, tham khảo khóa luận Tân; không thuộc
 các nhóm chính hoặc nhóm thu, không chạy mặc định.
@@ -20,7 +20,7 @@ import json
 from . import du_lieu
 from .tang_cuong import CauHinhTangCuong
 
-TEN_NHOM = ("thu", "chinh", "du_lieu_ao", "so_mau", "sigma", "kb3", "kb4", "phu_luc_do_thi")
+TEN_NHOM = ("thu", "chinh", "du_lieu_ao", "so_mau", "sigma", "kb3", "kb4", "moi", "phu_luc_do_thi")
 CAC_SEED = list(range(10))
 CHINH = ["ham_mu", "chon_dang_ham", "ridge", "svr", "rf", "gb", "mlp", "gpr"]
 AO = ["mlp", "svr", "gpr"]
@@ -49,6 +49,18 @@ NHOM = {
     "sigma": [_viec(kb, AO, sigma_lap=(0.01, 0.03, 0.05, 0.10)) for kb in ("KB1", "KB2")],
     "kb3": [_viec("KB3", ["chon_dang_ham", "ridge", "svr", "mlp", "gpr"])],
     "kb4": [_viec("KB4", ["tb_hinh_hoc", "tb_theo_muc", "ridge", "svr", "rf", "gb", "mlp", "gpr"], ("A", "C"))],
+    "moi": [
+        _viec(kb, mo_hinh, cach, n_ao, **tc)
+        for kb, tc in (("KB1", {}), ("KB2", {}), ("KB2", {"bo_ti_le": (0.075,)}))
+        for mo_hinh, cach, n_ao in (
+            (("gpr_lai",), ("A", "C"), (100,)),
+            # TabPFN học trong ngữ cảnh: >1000 hàng trên CPU một luồng chậm hàng chục phút/lần khớp,
+            # nên bản GCD-Sim dùng C×10 (~470 hàng), vẫn dưới giới hạn tiền huấn luyện 1000 hàng.
+            (("tabpfn",), ("A", "C"), (10,)),
+            (("gp_da_nhiem",), ("A",), (100,)),
+            (("tabm",), ("C",), (100, 1000)),
+        )
+    ],
     "phu_luc_do_thi": [_viec(kb, ["gng_r", "pgcn_r"]) for kb in ("KB1", "KB2")],
 }
 

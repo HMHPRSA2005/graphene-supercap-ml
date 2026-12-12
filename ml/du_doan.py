@@ -15,41 +15,25 @@ import pandas as pd
 from . import vat_ly
 from .danh_gia import khoang_95, khong_hop_le
 from .du_lieu import doc_so_lieu
-from .mo_hinh_ml import LUOI, TEN_MO_HINH, TOI_DA_HANG, tao_mo_hinh
-from .mo_hinh_nen import (MoHinhDangHam, MoHinhTrungBinhHinhHoc,
-                          MoHinhTrungBinhTheoMuc)
+from .thuc_nghiem import MO_HINH_NEN, TEN_MO_HINH, luoi_cua, tao_mo_hinh_theo_ten, toi_da_hang
 from .tang_cuong import CauHinhTangCuong, lay_mau_con, tao_tap_hoc
 
 GHI_CHU = "khớp lại để sử dụng, không phải kết quả kiểm tra"
-TEN_NEN = ("ham_mu", "chon_dang_ham", "tb_hinh_hoc", "tb_theo_muc")
-TEN_DO_THI = ("gng_r", "pgcn_r")
 
 
 def khop_toan_bo(ten, cach, n_ao, seed, tham_so=None):
     """Trả mô hình đã fit; mã hóa/chuẩn hóa được thực hiện bên trong mô hình."""
     bang = doc_so_lieu()
-    if ten in TEN_MO_HINH:
-        p = dict(LUOI[ten][0]) if tham_so is None else tham_so
-        mo_hinh = tao_mo_hinh(ten, p, seed=seed)
-    elif ten in TEN_DO_THI:
-        from .gng_r import LUOI_DO_THI, MoHinhDoThi
-        p = dict(LUOI_DO_THI[ten][0]) if tham_so is None else tham_so
-        mo_hinh = MoHinhDoThi(ten, p, seed=seed)
-    elif ten in TEN_NEN:
-        if tham_so:
-            raise ValueError("Mô hình nền không nhận --tham-so.")
-        p = {}
-        if ten in ("ham_mu", "chon_dang_ham"):
-            mo_hinh = MoHinhDangHam("exp" if ten == "ham_mu" else "auto")
-        elif ten == "tb_hinh_hoc":
-            mo_hinh = MoHinhTrungBinhHinhHoc()
-        else:
-            mo_hinh = MoHinhTrungBinhTheoMuc()
-    else:
+    if ten not in TEN_MO_HINH:
         raise ValueError(f"Mô hình không được hỗ trợ: {ten}")
+    if ten in MO_HINH_NEN and tham_so:
+        raise ValueError("Mô hình nền không nhận --tham-so.")
+    p = luoi_cua(ten)[0] if tham_so is None else tham_so
+    mo_hinh = tao_mo_hinh_theo_ten(ten, p, seed=seed)
     bang_hoc = tao_tap_hoc(bang, CauHinhTangCuong(cach=cach, n_ao=n_ao), seed)
-    if ten in TOI_DA_HANG:
-        bang_hoc = lay_mau_con(bang_hoc, TOI_DA_HANG[ten], seed)
+    gioi_han = toi_da_hang(ten)
+    if gioi_han is not None:
+        bang_hoc = lay_mau_con(bang_hoc, gioi_han, seed)
     mo_hinh.fit(bang_hoc, bang)
     mo_hinh.thong_tin_khop_ = dict(ghi_chu=GHI_CHU, mo_hinh=ten, cach=cach,
                                   n_ao=n_ao, seed=seed, tham_so=p,
@@ -175,7 +159,7 @@ def main(argv=None, *, mo_hinh=None, tt_best=None):
     dong = parser.add_mutually_exclusive_group()
     dong.add_argument("--J", type=float, nargs="+")
     dong.add_argument("--dong-mA", type=float, nargs="+")
-    parser.add_argument("--mo-hinh", choices=(*TEN_NEN, *TEN_MO_HINH, *TEN_DO_THI), default="gpr")
+    parser.add_argument("--mo-hinh", choices=TEN_MO_HINH, default="gpr")
     parser.add_argument("--cach", choices=("A", "B", "C", "D"), default="A",
                         help="Mặc định A (chỉ số đo thật); chọn cách theo kết quả Bảng 5.3.")
     parser.add_argument("--n-ao", type=int, default=100)
