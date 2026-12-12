@@ -42,7 +42,8 @@ try {
         Copy-Item -LiteralPath $ckpt.Trim() -Destination (Join-Path $moHinh 'tabpfn-v2-regressor.ckpt')
     }
 
-    $huongDan = 'app\HUONG_DAN_SU_DUNG.md'
+    # Hướng dẫn sử dụng app để ngoài repo: <project>\tutorials\ (chạy từ Code/)
+    $huongDan = '..\tutorials\HUONG_DAN_SU_DUNG.md'
     if (Test-Path -LiteralPath $huongDan -PathType Leaf) {
         Copy-Item -LiteralPath $huongDan -Destination $dist
     }

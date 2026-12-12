@@ -28,7 +28,7 @@ flowchart LR
 2. **Giải nén** file zip (không chạy exe trực tiếp bên trong zip).
 3. Mở `GCD-Predict.exe` trong thư mục vừa giải nén. Không cần cài Python.
 
-Nếu Windows báo *"Windows protected your PC"* (ứng dụng chưa có chữ ký số): bấm **More info → Run anyway**. Hướng dẫn dùng chi tiết: `HUONG_DAN_SU_DUNG.md` trong thư mục ứng dụng.
+Nếu Windows báo *"Windows protected your PC"* (ứng dụng chưa có chữ ký số): bấm **More info → Run anyway**. Hướng dẫn dùng chi tiết: `HUONG_DAN_SU_DUNG.md` trong thư mục ứng dụng sau khi giải nén.
 
 ## Cấu trúc và dữ liệu
 
@@ -112,7 +112,7 @@ Kiểm bộ nhớ riêng khi `tao_tap_hoc` sinh toàn bộ 48 điểm cách C ×
 | sigma | 360 | ~2,8 giờ (ước lượng cũ) |
 | kb3 | 400 | ~2,2 giờ (ước lượng cũ) |
 | kb4 | 128 | ~0,5 giờ (ước lượng cũ) |
-| moi | 329 | đo local: GP ~21 phút (8 luồng), TabPFN ~54 phút (14 luồng), TabM chiếm phần lớn; xem [HUONG_DAN_TRAIN_LAI.md](HUONG_DAN_TRAIN_LAI.md) |
+| moi | 329 | đo local: GP ~21 phút (8 luồng), TabPFN ~54 phút (14 luồng), TabM chiếm phần lớn |
 | **Tổng** | **2433** | **~15,3 giờ** cho sáu nhóm cũ + nhóm `moi` (đo local ở dòng trên), chưa gồm ghi GCD-Sim/đóng gói |
 
 Phiên 1 ~5,5 giờ; **Phiên 2 ~7,1 giờ** (chưa vượt mốc ~10 giờ nên không tách ×10000 thành phiên riêng); Phiên 3 ~2,7 giờ + sinh bảng/hình/đóng gói. Colab thay CPU/hạn mức có thể chậm hơn đáng kể; luôn theo ETA thực tế, dừng/kết nối lại và resume cùng thư mục nếu cần. Các nhóm độc lập không có nghĩa là được chạy đồng thời ghi cùng CSV.
@@ -251,7 +251,7 @@ Nếu sinh lại `ml.ve_hinh_ch5 --thu-muc ket_qua --ung-dung` hoặc `ml.so_san
 
 ### 5. Ứng dụng desktop GCD-Predict — bàn giao cho nhóm Vật lý kỹ thuật
 
-Giao diện PySide6 trong `app/` dùng chung các hàm `ml/` (không tính lại công thức) với 4 best trong `ket_qua/giai_doan_2/best/`: dự đoán một điện cực theo I (mA) hoặc J (A/g) có nhãn **đã đo / nội suy / NGOẠI SUY**, so sánh 8 điện cực cùng J, chọn mức dòng theo vùng ứng dụng (Δt, Pd, Ed), xem 48 số đo, xuất Excel/CSV/PNG. Hướng dẫn cho người dùng cuối: [app/HUONG_DAN_SU_DUNG.md](app/HUONG_DAN_SU_DUNG.md).
+Giao diện PySide6 trong `app/` dùng chung các hàm `ml/` (không tính lại công thức) với 4 best trong `ket_qua/giai_doan_2/best/`: dự đoán một điện cực theo I (mA) hoặc J (A/g) có nhãn **đã đo / nội suy / NGOẠI SUY**, so sánh 8 điện cực cùng J, chọn mức dòng theo vùng ứng dụng (Δt, Pd, Ed), xem 48 số đo, xuất Excel/CSV/PNG. Hướng dẫn cho người dùng cuối: `HUONG_DAN_SU_DUNG.md` đi kèm trong thư mục ứng dụng.
 
 | Tệp | Vai trò |
 |---|---|
@@ -300,7 +300,7 @@ python -X utf8 -m pytest -q tests
 | `sigma` / KB1, KB2 | Sai số lặp 1/3/5/10% | Hình 5.5 |
 | `kb3` / KB3 | Giữ k=1..5 mức thấp nhất/trải đều | Hình 5.6; bảng k đạt ngưỡng |
 | `kb4` / KB4 | Giới hạn chuyển sang tỉ lệ chưa đo | Bảng 5.6 |
-| `moi` / KB1, KB2 | 4 mô hình mới so với SVR/baseline cùng giao thức: `gpr_lai` (đường cong vật lý + GPR phần dư), `gp_da_nhiem` (GP đa nhiệm), `tabpfn` (TabPFN v2), `tabm` (TabM với GCD-Sim ×100/×1000) | `best/xep_hang_*.csv`; hướng dẫn chạy: [HUONG_DAN_TRAIN_LAI.md](HUONG_DAN_TRAIN_LAI.md) |
+| `moi` / KB1, KB2 | 4 mô hình mới so với SVR/baseline cùng giao thức: `gpr_lai` (đường cong vật lý + GPR phần dư), `gp_da_nhiem` (GP đa nhiệm), `tabpfn` (TabPFN v2), `tabm` (TabM với GCD-Sim ×100/×1000) | `best/xep_hang_*.csv` |
 | Khoảng dự đoán | PICP/W_rel trên điểm thật bị giấu | `do_phu.tex`, `do_phu_tung_seed.tex` |
 | `ml.ve_hinh_ch5 --ung-dung` | Ragone/đề xuất đo minh họa khớp toàn bộ | Hình 5.9–5.10, bảng `ung_dung_*` |
 | `ml.so_sanh` | 8 điện cực cùng J, không suy tỉ lệ tối ưu ngoài miền đã đo | CSV + PDF trong `so_sanh/`, bản chép `so_sanh_*.pdf` |
