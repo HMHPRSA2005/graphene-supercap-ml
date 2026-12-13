@@ -21,6 +21,18 @@ from ml.du_lieu import doc_so_lieu
 from ml.luu_best import tai_best
 
 KHOA_MO_HINH = ("chung", "co_khoang", "KB1", "KB2")
+# Ứng dụng tự chọn mô hình theo tính năng, người dùng không phải chọn:
+# - giá trị dự đoán, so sánh điện cực, Ragone, chọn theo ứng dụng: best_chung (điểm tổng hợp tốt nhất);
+# - khoảng 95% và đề xuất mức đo tiếp theo: best_co_khoang (mô hình có khoảng dự đoán được chọn).
+KHOA_DU_DOAN = "chung"
+KHOA_KHOANG = "co_khoang"
+TINH_NANG_MO_HINH: tuple[tuple[str, str], ...] = (
+    ("Dự đoán Csp, V̄, Ed, Pd, Δt", KHOA_DU_DOAN),
+    ("Khoảng 95% và đề xuất mức đo tiếp theo", KHOA_KHOANG),
+    ("So sánh 8 điện cực", KHOA_DU_DOAN),
+    ("Đường cong Ragone", KHOA_DU_DOAN),
+    ("Chọn theo ứng dụng", KHOA_DU_DOAN),
+)
 CAU_GIOI_HAN: tuple[str, ...] = (
     "Khớp lại trên toàn bộ 48 số đo để sử dụng, không phải kết quả kiểm tra.",
     "Giá trị vật liệu điện cực trong hệ ba điện cực, chuẩn hóa theo khối lượng hoạt chất; không phải thiết bị đóng gói.",
@@ -69,7 +81,7 @@ def thu_muc_best_mac_dinh() -> Path:
         return Path(thu_muc).expanduser()
     if getattr(sys, "frozen", False):
         return Path(sys.executable).parent / "mo_hinh"
-    return Path(__file__).resolve().parents[1] / "ket_qua" / "giai_doan_2_moi" / "best"
+    return Path(__file__).resolve().parents[1] / "ket_qua" / "giai_doan_2_gon" / "best"
 
 
 @dataclass(frozen=True)
@@ -103,6 +115,9 @@ class KetQuaDuDoan:
     bang: pd.DataFrame
     de_xuat: dict
     canh_bao: list[str]
+    # Khi dự đoán tự động: bảng đầy đủ của mô hình có khoảng (cùng thứ tự J) và thông tin của nó.
+    bang_khoang: pd.DataFrame | None = None
+    mo_hinh_khoang: ThongTinMoHinh | None = None
 
 
 def _so_viet(v: float, dinh_dang: str = "g") -> str:
@@ -310,6 +325,24 @@ class DichVu:
                *(f"{c}_do" for c in _COT_THAT), "khong_hop_le"]
         return KetQuaDuDoan(dc, tt, bang[cot], de_xuat, canh_bao)
 
+    def du_doan_tu_dong(self, ratio: float, gia_tri: Sequence[float] | None,
+                        don_vi: str = "mA") -> KetQuaDuDoan:
+        """Giá trị từ best_chung; khoảng 95% của Csp và đề xuất đo tiếp từ best_co_khoang."""
+        kq = self.du_doan(KHOA_DU_DOAN, ratio, gia_tri, don_vi)
+        try:
+            kq_k = self.du_doan(KHOA_KHOANG, ratio, gia_tri, don_vi)
+        except ValueError as exc:
+            kq.canh_bao.append(f"Không có khoảng 95% và đề xuất mức đo: {exc}")
+            return kq
+        bang = kq.bang.copy()
+        sau_csp = bang.columns.get_loc("Csp") + 1
+        for i, c in enumerate(c for c in ("Csp_L95", "Csp_U95") if c in kq_k.bang):
+            bang.insert(sau_csp + i, c, kq_k.bang[c].to_numpy())
+        # Cảnh báo ngoại suy đã có ở mô hình chính; giữ các lưu ý riêng của mô hình có khoảng.
+        canh_bao = kq.canh_bao + [s for s in kq_k.canh_bao if not s.startswith("NGOẠI SUY:")]
+        return KetQuaDuDoan(kq.dien_cuc, kq.mo_hinh, bang, kq_k.de_xuat, list(dict.fromkeys(canh_bao)),
+                            kq_k.bang, kq_k.mo_hinh)
+
     def so_sanh_cung_J(self, khoa: str, J: float) -> pd.DataFrame:
         j = np.array([_so_duong(J, "Mật độ dòng J")])
         mo_hinh, tt, canh_bao_nap = self._nap(khoa)
@@ -413,6 +446,8 @@ class DichVu:
             "Tham số": tt.tham_so,
             **{f"MAPE {kb} — {c} (%)": tt.mape.get(kb, {}).get(c, "Không có số liệu")
                for kb in ("KB1", "KB2") for c in ("Csp", "Pd")},
+            **({"Mô hình cho khoảng 95% và đề xuất": kq.mo_hinh_khoang.ten_hien_thi}
+               if kq.mo_hinh_khoang is not None else {}),
             "Tỉ lệ r": dc.ratio,
             "Khối lượng (mg)": dc.khoi_luong_mg,
             "Đơn vị": "; ".join(["I (mA)", *(TEN_COT[c] for c in _DON_VI)]),
@@ -426,6 +461,8 @@ class DichVu:
             pd.DataFrame(thong_tin.items(), columns=["Mục", "Giá trị"]).to_excel(
                 writer, sheet_name="thong_tin", index=False)
             _doi_ten_cot(pd.DataFrame([kq.de_xuat])).to_excel(writer, sheet_name="de_xuat", index=False)
+            if kq.bang_khoang is not None:
+                _doi_ten_cot(kq.bang_khoang).to_excel(writer, sheet_name="khoang_95", index=False)
             _doi_ten_cot(g[_COT_DO]).to_excel(writer, sheet_name="so_lieu_do", index=False)
         return duong_dan
 

@@ -271,3 +271,16 @@ def test_gp_da_nhiem_luoi_lon_khop_luoi_nho(dich_vu):
     nho = dich_vu.du_doan("co_khoang", 0.1, [dc.J_min, dc.J_max], "A/g").bang
     assert len(lon) > 1000
     np.testing.assert_allclose(lon.Csp.iloc[[0, -1]], nho.Csp, rtol=1e-3)
+
+
+def test_du_doan_tu_dong_lay_gia_tri_svr_va_khoang_gp(dich_vu):
+    muc = [10, 30, 300]
+    tu_dong = dich_vu.du_doan_tu_dong(0.1, muc)
+    svr = dich_vu.du_doan("chung", 0.1, muc)
+    gp = dich_vu.du_doan("co_khoang", 0.1, muc)
+    assert tu_dong.mo_hinh.khoa == "chung" and tu_dong.mo_hinh_khoang.khoa == "co_khoang"
+    assert tu_dong.bang["Csp"].tolist() == svr.bang["Csp"].tolist()
+    assert tu_dong.bang["Csp_L95"].tolist() == gp.bang["Csp_L95"].tolist()
+    assert list(tu_dong.bang.columns[3:6]) == ["Csp", "Csp_L95", "Csp_U95"]
+    assert tu_dong.de_xuat == gp.de_xuat and "dong_mA" in tu_dong.de_xuat
+    assert sum(s.startswith("NGOẠI SUY:") for s in tu_dong.canh_bao) == 1
